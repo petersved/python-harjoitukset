@@ -31,7 +31,7 @@ Tehdyt tehtävät:
 
 ### JS-Moduuli 4
 
-
+[Linkki JS-moduulin 4 kansioon](https://petersved.github.io/python-harjoitukset/Ohjelmisto2/mod04/dom-starters/module3-starters-main/)
 
 Tehdyt tehtävät:
 
