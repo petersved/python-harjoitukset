@@ -25,6 +25,20 @@ Tehdyt tehtävät:
 - Tehtävä 2: 2p
 - Tehtävä 3: 2p
 - Tehstävä 4: 2p
-- Tehtävä 5: 2p
+- Tehtävä 5: 2p 
+
+**Yhteensä 10p**
+
+### JS-Moduuli 4
+
+
+
+Tehdyt tehtävät:
+
+- Tehtävä 1: 2p
+- Tehtävä 2: 2p
+- Tehtävä 3: 2p
+- Tehtävä 4: 2p
+- Tehtävä 7: 2p
 
 **Yhteensä 10p**
